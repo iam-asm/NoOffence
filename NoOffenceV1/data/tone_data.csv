@@ -1,0 +1,10 @@
+text,label,tone_category
+"""I'm sorry to bother you, but could you check this?""",3,Polite
+"""This is absolutely unacceptable work.""",1,Aggressive
+"""Oh, because you're such an expert, right?""",4,Sarcastic
+"""The report is due on Friday at noon.""",0,Neutral
+"""I love how you never listen to instructions.""",4,Sarcastic
+"""Kindly revert back with the requested files.""",3,Formal
+"""I lowkey think we should yeet this feature.""",2,Gen Z
+"""Per my last email, the deadline hasn't changed.""",1,Passive-Aggressive
+
